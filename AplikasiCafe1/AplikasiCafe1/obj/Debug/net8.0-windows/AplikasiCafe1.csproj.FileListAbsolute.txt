@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.categoriesForm.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.customersForm.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.dashboard.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.home.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.inventoryForm.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.Properties.Resources.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.shopForm.resources
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.csproj.GenerateResource.cache
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.AssemblyInfo.cs
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Source\Repos\AplikasiCafe1\AplikasiCafe1\obj\Debug\net8.0-windows\AplikasiCafe1.sourcelink.json
